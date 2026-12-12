@@ -30,5 +30,9 @@ public class AuthController {
         userService.registerUser(user);
         return ResponseEntity.ok("User Register successfully");
     }
-
+    
+    @GetMapping("/health")
+    public ResponseEntity<String> healthCheck() {
+        return ResponseEntity.ok("Shortex API is running");
+    }
 }
